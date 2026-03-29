@@ -1,0 +1,35 @@
+-- ENG
+Explanation of JOIN behavior:
+
+1. INNER JOIN returns only rows where keys match in both tables.
+   - In our example, INNER JOIN produced 518 rows.
+
+2. LEFT JOIN keeps all rows from the left table, even if there is no matching row in the right table.
+   - Here, the row count remained 518 because all order_details have corresponding customers and shippers.
+   - There are no missing values (NULLs) in the relationships.
+
+3. RIGHT JOIN keeps all rows from the right table, even if there is no matching row in the left table.
+   - In our case, the row count also stayed 518 because all employees in the table already have orders.
+   - Again, no NULLs appear because all relationships exist.
+
+Conclusion:
+- The row count does not change when LEFT or RIGHT JOIN is used, because all records are linked and there are no missing values in the relationships.
+
+
+
+-- UA
+Пояснення поведінки JOIN:
+
+1. INNER JOIN повертає тільки ті рядки, де ключі співпадають у обох таблицях.
+   - У нашому прикладі INNER JOIN дав 518 рядків.
+
+2. LEFT JOIN зберігає всі рядки з лівої таблиці, навіть якщо немає відповідного рядка у правій таблиці.
+   - Тут кількість рядків залишилась 518, бо всі order_details мають відповідних клієнтів та перевізників.
+   - У зв'язках немає відсутніх значень (NULL).
+
+3. RIGHT JOIN зберігає всі рядки з правої таблиці, навіть якщо немає відповідного рядка у лівій таблиці.
+   - У нашому випадку кількість рядків також залишилась 518, бо всі співробітники вже мають замовлення.
+   - NULL-значень немає, бо всі зв’язки присутні.
+
+Висновок:
+- Кількість рядків не змінюється при використанні LEFT або RIGHT JOIN, тому що всі записи прив’язані і у зв’язках відсутні NULL-значення.
